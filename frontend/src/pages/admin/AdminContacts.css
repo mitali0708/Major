@@ -1,0 +1,146 @@
+/* Container Styling */
+.admin-contact-container {
+    padding: 25px;
+    background-color: #f9fbf9; /* Light green-grey background */
+    min-height: 100vh;
+}
+
+/* Header Section */
+.admin-header {
+    margin-bottom: 25px;
+    border-left: 5px solid #82C132;
+    padding-left: 15px;
+}
+
+.admin-header h2 {
+    color: #2d3436;
+    margin: 0;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.admin-header p {
+    color: #636e72;
+    margin-top: 5px;
+    font-size: 14px;
+}
+
+/* Table Wrapper */
+.contact-list {
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    overflow: hidden; /* Round corners mate */
+    border: 1px solid #e1e8e1;
+}
+
+/* Table Design */
+.admin-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.admin-table th {
+    background-color: #82C132; /* Tema main theme color */
+    color: #ffffff;
+    padding: 15px;
+    font-size: 14px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    display: flex-center;
+    align-items: center;
+    gap: 8px;
+}
+
+.admin-table th svg {
+    vertical-align: middle;
+    margin-right: 5px;
+}
+
+.admin-table td {
+    padding: 15px;
+    border-bottom: 1px solid #f1f1f1;
+    color: #444;
+    font-size: 14px;
+    vertical-align: middle;
+}
+
+.admin-table tr:hover {
+    background-color: #f4f9eb; /* Row hover effect */
+    transition: 0.2s ease;
+}
+
+/* Specific Cell Styling */
+.admin-table td strong {
+    color: #2d3436;
+    font-weight: 600;
+}
+
+.subject-tag {
+    background: #e8f5e9;
+    color: #2e7d32;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+    display: inline-block;
+    border: 1px solid #c8e6c9;
+}
+
+.msg-text {
+    max-width: 250px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis; /* Jo message moto hoy to ... thase */
+    color: #636e72;
+    cursor: pointer;
+}
+
+.msg-text:hover {
+    white-space: normal; /* Hover par aakho message dikhavva mate */
+    color: #333;
+}
+
+/* Delete Button */
+.del-icon-btn {
+    background: #fff0f0;
+    color: #d63031;
+    border: 1px solid #ffdadb;
+    padding: 8px;
+    border-radius: 8px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+}
+
+.del-icon-btn:hover {
+    background: #d63031;
+    color: #ffffff;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(214, 48, 49, 0.2);
+}
+
+/* No Data & Empty State */
+.no-data {
+    padding: 50px;
+    text-align: center;
+    color: #b2bec3;
+    font-size: 18px;
+    font-style: italic;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .admin-table {
+        display: block;
+        overflow-x: auto; /* Mobile ma scroll thase */
+    }
+    
+    .msg-text {
+        max-width: 150px;
+    }
+}

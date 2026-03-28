@@ -1,0 +1,233 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap');
+
+:root {
+  --primary-green: #4CAF50;
+  --dark-green: #3e8e41;
+  --badge-red: #ef4444;
+  --text-color: #444;
+}
+
+.navbar {
+  width: 90%;
+  margin: auto;
+  padding: 15px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: "Poppins", sans-serif;
+  border-bottom: 1px solid #eee;
+}
+
+/* --- Logo --- */
+.logo {
+  font-size: 26px;
+  font-weight: 600;
+  color: #333;
+  cursor: pointer;
+}
+
+.logo span {
+  color: var(--primary-green);
+}
+
+/* --- Nav Links --- */
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 30px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: var(--text-color);
+  font-size: 15px;
+  font-weight: 500;
+  position: relative;
+  transition: 0.3s;
+}
+
+.nav-links a::after {
+  content: "";
+  width: 0%;
+  height: 2px;
+  background: var(--primary-green);
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  transition: 0.3s;
+}
+
+.nav-links a:hover::after {
+  width: 100%;
+}
+
+.nav-links a:hover {
+  color: var(--primary-green);
+}
+
+/* --- Right Side Icons & Actions --- */
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 25px; /* Thoda gap badhaya hai clarity ke liye */
+}
+
+/* Common Wrapper for Icons with Badges */
+.nav-icon-wrapper {
+  position: relative;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  color: var(--primary-green); /* Cart & Wishlist both Green */
+  transition: transform 0.2s ease, color 0.3s;
+}
+
+.nav-icon-wrapper:hover {
+  transform: scale(1.1);
+  color: var(--dark-green);
+}
+
+/* Badge Styling (Uniform for both Cart & Wishlist) */
+.navbar-badge {
+  position: absolute;
+  top: -8px;
+  right: -10px;
+  background: var(--badge-red);
+  color: white;
+  font-size: 10px;
+  font-weight: 800;
+  min-width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid white;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  animation: popBadge 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+@keyframes popBadge {
+  0% { transform: scale(0); }
+  100% { transform: scale(1); }
+}
+
+/* --- User Profile --- */
+.user-profile-wrapper {
+  position: relative;
+}
+
+.profile-trigger {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  padding: 5px 12px;
+  border-radius: 25px;
+  background: #fff;
+  border: 1px solid #eee;
+  transition: 0.3s;
+}
+
+.profile-trigger:hover, .profile-trigger.active {
+  border-color: var(--primary-green);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.avatar-circle {
+  width: 32px;
+  height: 32px;
+  background: var(--primary-green);
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.user-name {
+  font-size: 14px;
+  font-weight: 500;
+  color: #333;
+}
+
+.rotate {
+  transform: rotate(180deg);
+}
+
+/* Dropdown Menu */
+.profile-dropdown-menu {
+  position: absolute;
+  top: 120%;
+  right: 0;
+  background: white;
+  min-width: 200px;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+  padding: 8px 0;
+  z-index: 1000;
+  border: 1px solid #f0f0f0;
+  animation: slideIn 0.3s ease;
+}
+
+.profile-dropdown-menu a, 
+.profile-dropdown-menu button {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 20px;
+  width: 100%;
+  border: none;
+  background: none;
+  color: #555;
+  font-size: 14px;
+  text-decoration: none;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.profile-dropdown-menu a:hover {
+  background: #f4fbf4;
+  color: var(--primary-green);
+}
+
+.dropdown-divider {
+  height: 1px;
+  background: #eee;
+  margin: 5px 0;
+}
+
+.logout-btn {
+  color: #d9534f !important;
+}
+
+.logout-btn:hover {
+  background: #fff5f5 !important;
+}
+
+/* --- Buttons --- */
+.login-btn {
+  background: var(--primary-green);
+  color: white;
+  padding: 8px 20px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.login-btn:hover {
+  background: var(--dark-green);
+  box-shadow: 0 4px 12px rgba(76, 175, 80, 0.2);
+}
+
+@keyframes slideIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Heart/Wishlist Specific */

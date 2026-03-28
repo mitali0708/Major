@@ -1,0 +1,68 @@
+.admin-reviews-page {
+    padding: 30px;
+    background: #f8f9fa;
+    min-height: 100vh;
+}
+
+.admin-header {
+    margin-bottom: 25px;
+}
+
+.admin-header h2 { color: #2d3436; font-size: 24px; }
+
+.table-wrapper {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+    overflow: hidden;
+}
+
+.review-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.review-table th {
+    background: #4caf50;
+    color: white;
+    padding: 15px;
+    font-weight: 500;
+}
+
+.review-table td {
+    padding: 15px;
+    border-bottom: 1px solid #eee;
+    color: #636e72;
+}
+
+.rating-badge {
+    background: #fff9db;
+    color: #f1c40f;
+    padding: 4px 10px;
+    border-radius: 50px;
+    font-weight: bold;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.msg-cell {
+    max-width: 300px;
+    font-size: 0.9rem;
+}
+
+.del-btn {
+    background: #ffeaa7;
+    color: #d63031;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.del-btn:hover {
+    background: #ff7675;
+    color: white;
+}

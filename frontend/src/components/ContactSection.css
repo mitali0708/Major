@@ -1,0 +1,144 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+.contact-professional {
+  padding: 80px 5%;
+  background: #f8fafc;
+  font-family: 'Poppins', sans-serif;
+  overflow-x: hidden; /* Screen se bahar na jaye */
+}
+
+.contact-main-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); /* Responsive Grid */
+  gap: 50px;
+  align-items: start;
+}
+
+/* Left Side: Info Styling */
+.contact-info-panel {
+  padding-right: 20px;
+}
+
+.sub-title {
+  color: #4caf50;
+  padding: 5px 15px;
+  background-color: #e8f5e9;
+  font-weight: 700;
+  font-size: 13px;
+  text-transform: uppercase;
+  border-radius: 50px;
+  display: inline-block;
+}
+
+.main-title {
+  font-size: clamp(32px, 5vw, 42px); /* Text size adjust automatically */
+  font-weight: 800;
+  margin: 20px 0;
+  color: #1e293b;
+  line-height: 1.2;
+}
+
+.highlight { color: #4caf50; }
+
+.description {
+  color: #64748b;
+  margin-bottom: 40px;
+  line-height: 1.6;
+}
+
+.info-details {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.info-box {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+.icon-wrapper {
+  background: white;
+  color: #4caf50;
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+  flex-shrink: 0;
+}
+
+.info-box h4 { margin: 0; font-size: 15px; color: #1e293b; }
+.info-box p { margin: 2px 0 0; color: #64748b; font-size: 14px; }
+
+/* Right Side: Form Card */
+.form-card {
+  background: white;
+  padding: 40px; /* Padding thodi kam ki hai design fix karne ke liye */
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.06);
+  border: 1px solid #f1f5f9;
+}
+
+.form-header h3 { font-size: 22px; margin-bottom: 8px; color: #1e293b; }
+.form-header p { font-size: 14px; color: #64748b; margin-bottom: 25px; }
+
+.input-field { margin-bottom: 18px; }
+.input-field label {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #334155;
+}
+
+.input-field input, .input-field select, .input-field textarea {
+  width: 100%;
+  padding: 12px 15px;
+  border: 1.5px solid #e2e8f0;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 14px;
+  outline: none;
+  box-sizing: border-box; /* Crucial for layout fix */
+}
+
+.input-field input:focus, .input-field textarea:focus {
+  border-color: #4caf50;
+  background: #fff;
+}
+
+.input-field textarea { height: 100px; resize: none; }
+
+.submit-btn {
+  width: 100%;
+  background: #1e293b;
+  color: white;
+  border: none;
+  padding: 15px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex; 
+  align-items: center; 
+  justify-content: center; 
+  gap: 10px;
+  transition: 0.3s;
+}
+
+.submit-btn:hover {
+  background: #4caf50;
+  transform: translateY(-2px);
+}
+
+/* Tablet & Mobile Fixes */
+@media (max-width: 768px) {
+  .contact-professional { padding: 50px 20px; }
+  .main-title { font-size: 32px; }
+  .form-card { padding: 30px 20px; }
+}

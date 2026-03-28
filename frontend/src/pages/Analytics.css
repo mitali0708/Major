@@ -1,0 +1,101 @@
+.analytics-page {
+    background-color: #f8fafc;
+    min-height: 100vh;
+    padding: 40px 20px;
+    font-family: 'Poppins', sans-serif;
+}
+
+.analytics-header {
+    max-width: 1100px;
+    margin: 0 auto 30px;
+}
+
+.analytics-header h1 { color: #0f172a; margin: 10px 0 5px; font-weight: 800; }
+.analytics-header p { color: #64748b; margin: 0; }
+
+.back-btn {
+    background: white; border: 1px solid #e2e8f0; padding: 8px 15px; border-radius: 10px;
+    cursor: pointer; display: flex; align-items: center; gap: 8px; font-weight: 600; color: #475569;
+}
+
+.analytics-grid {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* Metrics Row */
+.metrics-row {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.metric-card {
+    background: white; padding: 25px; border-radius: 20px; display: flex; align-items: center; gap: 20px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+}
+
+.metric-icon {
+    width: 50px; height: 50px; border-radius: 15px; display: flex; align-items: center; justify-content: center;
+}
+.metric-icon.rev { background: #dcfce7; color: #166534; }
+.metric-icon.bag { background: #e0f2fe; color: #0369a1; }
+.metric-icon.success { background: #fef9c3; color: #a16207; }
+
+.metric-card p { margin: 0; font-size: 13px; color: #64748b; }
+.metric-card h3 { margin: 5px 0 0; font-size: 22px; color: #0f172a; font-weight: 800; }
+
+/* Charts Layout */
+.charts-container {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 20px;
+}
+
+.chart-box {
+    background: white; padding: 25px; border-radius: 24px; box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+}
+
+.chart-box h3 { font-size: 16px; margin-bottom: 25px; color: #1e293b; font-weight: 700; }
+
+@media (max-width: 768px) {
+    .charts-container { grid-template-columns: 1fr; }
+}
+.full-width-chart {
+    grid-column: span 2; /* Desktop par pura width lega */
+}
+
+.custom-tooltip {
+    background: white;
+    padding: 10px 15px;
+    border-radius: 12px;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+    border: none;
+    font-size: 14px;
+}
+
+.custom-tooltip p { margin: 0; color: #64748b; }
+.custom-tooltip b { color: #1e293b; font-size: 16px; }
+
+/* Category Cards for Project Explanation */
+.category-summary {
+    display: flex;
+    gap: 15px;
+    overflow-x: auto;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+.cat-mini-card {
+    background: white;
+    min-width: 140px;
+    padding: 15px;
+    border-radius: 16px;
+    text-align: center;
+    border: 1px solid #f1f5f9;
+}
+
+.cat-mini-card .icon { font-size: 24px; display: block; margin-bottom: 5px; }
+.cat-mini-card span { font-size: 12px; color: #64748b; font-weight: 500; }
+.cat-mini-card h4 { margin: 5px 0 0; font-size: 16px; color: #1e293b; }
